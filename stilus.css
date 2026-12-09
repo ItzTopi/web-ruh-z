@@ -1,10 +1,15 @@
-main{
-    max-width: 1000px;
-    width: 100%;
-    margin: auto;
+main{   
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-areas:"n n n"
+                        "as1 ar as2"
+                        "f f f";
+}
+nav{
+    grid-area: n;
 }
 h1{
-    align-items: center;
+    text-align: center;
 }
 img{
     width: 15%;
@@ -15,6 +20,22 @@ li{
 }
 a{
     text-decoration-line:none;
+}
+.as1{
+    grid-area: as1;
+    
+}
+.as1 img{
+    width: 100%;
+}
+.as2{
+    grid-area: as2;
+}
+.as2 img{
+    width: 100%;
+}
+article{
+    grid-area: ar;
 }
 nav ul{
     display: grid;
@@ -27,7 +48,21 @@ nav ul li{
 table tr{
     display: grid;
     grid-template-columns: 1fr 3fr 1fr 1fr;
+    border: 1px solid black;
 }
-table{
-    
+td img{
+    width: 100%;
+}
+.cim{
+    text-align: center;
+}
+footer{
+    grid-area: f;
+}
+.mod{
+    border: 1px solid black;
+    text-align: center;
+}
+table tr {
+    align-items: center;
 }
