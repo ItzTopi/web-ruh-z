@@ -1,19 +1,25 @@
 main{
     background-color: rgb(136,231,136);
     text-align: center;
-    font-size: 10px;
+    font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
-    display: ;
-    grid-template-columns:  ;
-    grid-template-areas: h h h h
-                        n as1 as2 n
-                        n as3 as4 n
-                        f f f f;
+    display: grid;
+    grid-template-columns: 50px 1fr 1fr 50px ;
+    grid-template-areas: "h h h h"
+                        "as1 n n as2"
+                        "as1 ar ar as2"
+                        "f f f f";
     gap: 20px;
-}
 
+}
+.bal{
+    grid-area: as1;
+}
+.jobb{
+    grid-area: as2;
+}
 img{
-    width: 18%;
+    width: 30%;
     border: 3px solid black;
     
 }
@@ -22,11 +28,14 @@ h1{
 }
 article{
     font-size: 15px;
+    display: grid;
     grid-area: ar;
+    grid-template-columns: 1fr 1fr 1fr;
 }
 nav ul{ 
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr ;
+    
 }
 header{
     grid-area: h;
@@ -40,12 +49,13 @@ header{
 footer{
     grid-area: f;
 }
-li{
-
-}
 a{
     text-decoration: none;
 }
 nav{
     grid-area: n;
+}
+li{
+    list-style-type: none;
+    
 }
