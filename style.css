@@ -3,11 +3,11 @@ main{
     text-align: center;
     font-size: 10px;
     font-family: Arial, Helvetica, sans-serif;
-    display: grid;
+    display: ;
     grid-template-columns:  ;
-    grid-template-areas: h h h h 
+    grid-template-areas: h h h h
                         n as1 as2 n
-                        n ar ar n
+                        n as3 as4 n
                         f f f f;
     gap: 20px;
 }
@@ -24,8 +24,9 @@ article{
     font-size: 15px;
     grid-area: ar;
 }
-nav{ 
-    grid-area:n;
+nav ul{ 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
 }
 header{
     grid-area: h;
@@ -38,4 +39,13 @@ header{
 }
 footer{
     grid-area: f;
+}
+li{
+
+}
+a{
+    text-decoration: none;
+}
+nav{
+    grid-area: n;
 }
