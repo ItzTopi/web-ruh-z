@@ -1,14 +1,41 @@
 main{
-    background-color: aliceblue;
+    background-color: rgb(136,231,136);
     text-align: center;
     font-size: 10px;
     font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+    grid-template-columns:  ;
+    grid-template-areas: h h h h 
+                        n as1 as2 n
+                        n ar ar n
+                        f f f f;
+    gap: 20px;
 }
 
 img{
-    width: 20%;
+    width: 18%;
+    border: 3px solid black;
     
 }
 h1{
     font-size: 25px;
+}
+article{
+    font-size: 15px;
+    grid-area: ar;
+}
+nav{ 
+    grid-area:n;
+}
+header{
+    grid-area: h;
+}
+.aside1{
+    grid-area: as1;
+}
+.aside2{
+    grid-area: as2;
+}
+footer{
+    grid-area: f;
 }
